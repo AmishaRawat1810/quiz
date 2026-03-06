@@ -1,8 +1,11 @@
 {
   "tasks": {
-    "dev": "deno run --watch main.ts"
+    "dev": "deno run --watch main.ts",
+    "static-serve": "serve ."
   },
   "imports": {
-    "@std/assert": "jsr:@std/assert@1"
+    "@hono/hono": "jsr:@hono/hono@^4.12.5",
+    "@std/assert": "jsr:@std/assert@1",
+    "@std/testing": "jsr:@std/testing@^1.0.17"
   }
 }
