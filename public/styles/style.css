@@ -7,6 +7,10 @@ body>* {
   margin: 2em;
 }
 
+fieldset {
+  border: none;
+}
+
 form {
   display: flex;
   flex-direction: column;

@@ -1,0 +1,17 @@
+export const ELEMENTS = {
+  DIV: 'div',
+  P: 'p',
+  H3: 'h3',
+  TR: 'tr',
+  TD: 'td',
+  TABLE: 'table',
+  IMG: 'img',
+  HEADERS: 'headers',
+  H2: 'h2',
+  FORM: 'form',
+  INPUT: 'input',
+  LABEL: 'label',
+  BUTTON: 'button',
+  FIELDSET: 'fieldset',
+  LEGEND: 'legend',
+}
